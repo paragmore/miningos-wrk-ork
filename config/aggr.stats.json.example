@@ -472,6 +472,10 @@
       "spare_part_inventory_location_group_cnt_aggr": {
         "op": "obj_concat",
         "src": "spare_part_inventory_location_group_cnt"
+      },
+      "seated_parts_tank_group_cnt_aggr": {
+        "op": "obj_concat",
+        "src": "seated_parts_tank_group_cnt"
       }
     }
   }
